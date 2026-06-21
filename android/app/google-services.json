@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522424378326",
+    "project_id": "daffapab",
+    "storage_bucket": "daffapab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522424378326:android:7bdc81fac2e7f859ff7a77",
+        "android_client_info": {
+          "package_name": "com.example.remidi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_bj5Zbc9U1al0b8SeHlMMVI_B02uFWDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
